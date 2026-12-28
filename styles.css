@@ -122,6 +122,11 @@ h2 { max-width: 760px; font-size: clamp(2.8rem, 5.2vw, 5rem); }
 .interest-card { position: relative; min-height: 430px; padding: 2.25rem; background: var(--ink); overflow: hidden; }
 .interest-card::after { content: ""; position: absolute; width: 120px; height: 120px; right: -45px; bottom: -45px; border: 1px solid rgba(215,174,85,.13); transform: rotate(45deg); }
 .interest-card.featured { background: linear-gradient(145deg, #1c1911, #0f0f0f); }
+.interest-card.presentation-card { grid-column: 1 / -1; min-height: 0; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.presentation-card h3 { margin: .5rem 0; }
+.interest-card.presentation-card p { min-height: 0; }
+.presentation-card a { color: var(--gold-bright); font-size: .68rem; letter-spacing: .12em; text-decoration: none; text-transform: uppercase; white-space: nowrap; }
+.presentation-card a:hover { text-decoration: underline; }
 .card-number { position: absolute; right: 1.8rem; top: 1.5rem; color: #544b38; font-family: ui-monospace, monospace; font-size: .7rem; }
 .hex-icon { width: 52px; height: 58px; display: grid; place-items: center; color: var(--black); background: var(--gold); clip-path: polygon(25% 6.7%,75% 6.7%,100% 50%,75% 93.3%,25% 93.3%,0 50%); margin-bottom: 3rem; font-weight: 800; }
 .hex-icon img { width: 100%; height: 100%; display: block; object-fit: cover; clip-path: inherit; }
@@ -172,6 +177,7 @@ footer > div > p:last-child { color: #aaa499; max-width: 650px; }
   .interest-grid { grid-template-columns: 1fr; }
   .interest-card { min-height: auto; }
   .interest-card p { min-height: auto; }
+  .interest-card.presentation-card { align-items: flex-start; flex-direction: column; gap: 1.25rem; }
   .publications-panel { grid-template-columns: 1fr; }
   .publication-placeholder { padding: 1.5rem 0 0; border-left: 0; border-top: 1px solid var(--line); }
   .experience-intro { position: static; }

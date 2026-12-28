@@ -87,6 +87,7 @@ h1 em { color: var(--gold-bright); font-weight: 400; }
 .hex { position: absolute; display: grid; place-items: center; clip-path: polygon(25% 6.7%,75% 6.7%,100% 50%,75% 93.3%,25% 93.3%,0 50%); }
 .hex-large { width: min(29vw, 370px); aspect-ratio: .87; top: 50%; left: 50%; transform: translate(-50%, -50%); background: linear-gradient(145deg, rgba(240,204,121,.2), rgba(240,204,121,.02)); }
 .hex-large::before { content: ""; position: absolute; inset: 2px; clip-path: inherit; background: var(--black); }
+.hex-large img { position: absolute; inset: 2px; z-index: 1; width: calc(100% - 4px); height: calc(100% - 4px); object-fit: cover; clip-path: inherit; }
 .hex-large span { z-index: 1; color: var(--gold-bright); font-family: Georgia, serif; font-size: clamp(5rem, 10vw, 9rem); text-shadow: 0 0 45px rgba(240,204,121,.2); }
 .hex-small { width: 70px; aspect-ratio: .87; left: 4%; top: 17%; background: var(--gold); opacity: .22; }
 .orbit { position: absolute; border: 1px solid rgba(215,174,85,.28); border-radius: 50%; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-23deg); }
